@@ -1,0 +1,5 @@
+exifread
+tinytag
+pyfakefs
+ruff
+pyinstaller

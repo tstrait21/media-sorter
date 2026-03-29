@@ -59,7 +59,7 @@ The code is organized to separate core logic from external concerns like file sy
 
 ### Prerequisites
 
-This project uses [Conda](https://docs.conda.io/en/latest/) to manage its environment.
+This project uses `venv` to manage its environment.
 
 ### Installation
 
@@ -69,10 +69,11 @@ This project uses [Conda](https://docs.conda.io/en/latest/) to manage its enviro
     cd media-sorter
     ```
 
-2.  **Create and activate the Conda environment:**
+2.  **Create and activate the virtual environment:**
     ```bash
-    conda env create -f environment.yml
-    conda activate media-sorter
+    python3 -m venv .venv
+    source .venv/bin/activate  # On Windows use `.venv\Scripts\activate`
+    pip install -r requirements.txt
     ```
 
 ### Usage
@@ -102,7 +103,7 @@ This project uses `ruff` for linting and `unittest` for testing. The `Makefile` 
 You can build a standalone executable for the application using PyInstaller. This allows you to run the sorter without needing to have Python or any dependencies installed.
 
 1.  **Install the build dependencies:**
-    Make sure you have the Conda environment activated.
+    Make sure you have the virtual environment activated.
 
 2.  **Build the executable:**
     ```bash
